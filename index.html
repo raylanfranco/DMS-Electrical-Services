@@ -1,0 +1,1830 @@
+<html lang="en" vid="0"><head vid="1">
+    <meta charset="UTF-8" vid="2">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
+    <title vid="4">DMS Electrical | High-Voltage Industrial Precision</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" vid="6">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" vid="7">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=IBM+Plex+Mono:wght@300;400;500;600&amp;display=swap" rel="stylesheet" vid="8">
+    <script src="https://unpkg.com/@phosphor-icons/web" vid="9"></script>
+    <style vid="10">
+        body {
+            font-family: 'IBM Plex Mono', monospace;
+            background-color: #FFFFFF;
+            color: #0D0D0D;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .display-font {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 0.05em;
+        }
+        .bg-offblack { background-color: #0D0D0D; }
+        .text-offblack { color: #0D0D0D; }
+        .bg-electric-blue { background-color: #0057FF; }
+        .text-electric-blue { color: #0057FF; }
+        .border-electric-blue { border-color: #0057FF; }
+        
+        /* Hero headline responsive sizing */
+        .hero-headline {
+            font-size: clamp(3.5rem, 10vw, 9rem);
+        }
+
+        /* Hero stagger fade-in animations */
+        .hero-fade {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: heroFadeIn 0.8s ease forwards;
+        }
+        .hero-fade-1 { animation-delay: 0.2s; }
+        .hero-fade-2 { animation-delay: 0.5s; }
+        .hero-fade-3 { animation-delay: 0.8s; }
+        .hero-fade-4 { animation-delay: 1.1s; }
+
+        @keyframes heroFadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll indicator animation */
+        .scroll-line {
+            animation: scrollPulse 2s ease-in-out infinite;
+        }
+        @keyframes scrollPulse {
+            0% { top: -50%; }
+            50% { top: 100%; }
+            100% { top: -50%; }
+        }
+
+        /* Parallax will be handled via JS */
+
+        .no-rounded {
+            border-radius: 0 !important;
+        }
+
+        input, textarea {
+            border-radius: 0 !important;
+            outline: none !important;
+        }
+
+        .grid-clinical {
+            display: grid;
+            gap: 1px;
+            background-color: #0D0D0D;
+            border: 1px solid #0D0D0D;
+        }
+        .grid-clinical > div {
+            background-color: #FFFFFF;
+        }
+
+        .grid-clinical-dark {
+            display: grid;
+            gap: 1px;
+            background-color: #333333;
+            border: 1px solid #333333;
+        }
+        .grid-clinical-dark > div {
+            background-color: #0D0D0D;
+        }
+    </style>
+
+  <style type="text/css">
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.pointer-events-none {
+  pointer-events: none;
+}
+.fixed {
+  position: fixed;
+}
+.absolute {
+  position: absolute;
+}
+.relative {
+  position: relative;
+}
+.inset-0 {
+  inset: 0px;
+}
+.-right-4 {
+  right: -1rem;
+}
+.bottom-12 {
+  bottom: 3rem;
+}
+.left-0 {
+  left: 0px;
+}
+.left-1\/2 {
+  left: 50%;
+}
+.right-12 {
+  right: 3rem;
+}
+.top-0 {
+  top: 0px;
+}
+.top-1\/2 {
+  top: 50%;
+}
+.z-0 {
+  z-index: 0;
+}
+.z-10 {
+  z-index: 10;
+}
+.z-50 {
+  z-index: 50;
+}
+.col-span-2 {
+  grid-column: span 2 / span 2;
+}
+.m-20 {
+  margin: 5rem;
+}
+.mb-1 {
+  margin-bottom: 0.25rem;
+}
+.mb-10 {
+  margin-bottom: 2.5rem;
+}
+.mb-12 {
+  margin-bottom: 3rem;
+}
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+.mb-20 {
+  margin-bottom: 5rem;
+}
+.mb-24 {
+  margin-bottom: 6rem;
+}
+.mb-4 {
+  margin-bottom: 1rem;
+}
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+.mb-8 {
+  margin-bottom: 2rem;
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.grid {
+  display: grid;
+}
+.hidden {
+  display: none;
+}
+.h-12 {
+  height: 3rem;
+}
+.h-2\/3 {
+  height: 66.666667%;
+}
+.h-20 {
+  height: 5rem;
+}
+.h-4 {
+  height: 1rem;
+}
+.h-6 {
+  height: 1.5rem;
+}
+.h-8 {
+  height: 2rem;
+}
+.h-\[1px\] {
+  height: 1px;
+}
+.h-\[400px\] {
+  height: 400px;
+}
+.h-\[500px\] {
+  height: 500px;
+}
+.h-\[600px\] {
+  height: 600px;
+}
+.h-\[800px\] {
+  height: 800px;
+}
+.h-full {
+  height: 100%;
+}
+.h-screen {
+  height: 100vh;
+}
+.w-12 {
+  width: 3rem;
+}
+.w-2\/3 {
+  width: 66.666667%;
+}
+.w-4 {
+  width: 1rem;
+}
+.w-6 {
+  width: 1.5rem;
+}
+.w-8 {
+  width: 2rem;
+}
+.w-\[400px\] {
+  width: 400px;
+}
+.w-\[45\%\] {
+  width: 45%;
+}
+.w-\[55\%\] {
+  width: 55%;
+}
+.w-\[600px\] {
+  width: 600px;
+}
+.w-\[800px\] {
+  width: 800px;
+}
+.w-full {
+  width: 100%;
+}
+.max-w-md {
+  max-width: 28rem;
+}
+.max-w-sm {
+  max-width: 24rem;
+}
+.max-w-xl {
+  max-width: 36rem;
+}
+.-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.-translate-y-1\/2 {
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.resize-none {
+  resize: none;
+}
+.appearance-none {
+  appearance: none;
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.flex-col {
+  flex-direction: column;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-center {
+  align-items: center;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-12 {
+  gap: 3rem;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-20 {
+  gap: 5rem;
+}
+.gap-24 {
+  gap: 6rem;
+}
+.gap-4 {
+  gap: 1rem;
+}
+.gap-6 {
+  gap: 1.5rem;
+}
+.gap-8 {
+  gap: 2rem;
+}
+.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+.space-y-12 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(3rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(3rem * var(--tw-space-y-reverse));
+}
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.rounded-full {
+  border-radius: 9999px;
+}
+.border {
+  border-width: 1px;
+}
+.border-\[1px\] {
+  border-width: 1px;
+}
+.border-b {
+  border-bottom-width: 1px;
+}
+.border-l-2 {
+  border-left-width: 2px;
+}
+.border-l-8 {
+  border-left-width: 8px;
+}
+.border-t {
+  border-top-width: 1px;
+}
+.border-black {
+  --tw-border-opacity: 1;
+  border-color: rgb(0 0 0 / var(--tw-border-opacity, 1));
+}
+.border-black\/10 {
+  border-color: rgb(0 0 0 / 0.1);
+}
+.border-black\/20 {
+  border-color: rgb(0 0 0 / 0.2);
+}
+.border-white\/10 {
+  border-color: rgb(255 255 255 / 0.1);
+}
+.border-white\/20 {
+  border-color: rgb(255 255 255 / 0.2);
+}
+.border-white\/5 {
+  border-color: rgb(255 255 255 / 0.05);
+}
+.bg-transparent {
+  background-color: transparent;
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+.bg-white\/10 {
+  background-color: rgb(255 255 255 / 0.1);
+}
+.bg-white\/5 {
+  background-color: rgb(255 255 255 / 0.05);
+}
+.p-1 {
+  padding: 0.25rem;
+}
+.p-12 {
+  padding: 3rem;
+}
+.p-20 {
+  padding: 5rem;
+}
+.px-10 {
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+.px-12 {
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
+.px-20 {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+.px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-32 {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+.pb-12 {
+  padding-bottom: 3rem;
+}
+.pl-3 {
+  padding-left: 0.75rem;
+}
+.pt-12 {
+  padding-top: 3rem;
+}
+.pt-20 {
+  padding-top: 5rem;
+}
+.pt-24 {
+  padding-top: 6rem;
+}
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+}
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+}
+.text-5xl {
+  font-size: 3rem;
+  line-height: 1;
+}
+.text-6xl {
+  font-size: 3.75rem;
+  line-height: 1;
+}
+.text-8xl {
+  font-size: 6rem;
+  line-height: 1;
+}
+.text-\[10px\] {
+  font-size: 10px;
+}
+.text-\[25rem\] {
+  font-size: 25rem;
+}
+.text-\[9rem\] {
+  font-size: 9rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-light {
+  font-weight: 300;
+}
+.font-medium {
+  font-weight: 500;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.leading-\[0\.85\] {
+  line-height: 0.85;
+}
+.leading-loose {
+  line-height: 2;
+}
+.leading-none {
+  line-height: 1;
+}
+.leading-relaxed {
+  line-height: 1.625;
+}
+.leading-tight {
+  line-height: 1.25;
+}
+.tracking-\[0\.3em\] {
+  letter-spacing: 0.3em;
+}
+.tracking-\[0\.5em\] {
+  letter-spacing: 0.5em;
+}
+.tracking-tighter {
+  letter-spacing: -0.05em;
+}
+.tracking-widest {
+  letter-spacing: 0.1em;
+}
+.text-black {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.text-white\/40 {
+  color: rgb(255 255 255 / 0.4);
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.opacity-10 {
+  opacity: 0.1;
+}
+.opacity-20 {
+  opacity: 0.2;
+}
+.opacity-30 {
+  opacity: 0.3;
+}
+.opacity-40 {
+  opacity: 0.4;
+}
+.opacity-50 {
+  opacity: 0.5;
+}
+.opacity-60 {
+  opacity: 0.6;
+}
+.opacity-70 {
+  opacity: 0.7;
+}
+.opacity-\[0\.03\] {
+  opacity: 0.03;
+}
+.outline {
+  outline-style: solid;
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.group:hover .group-hover\:translate-x-2 {
+  --tw-translate-x: 0.5rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group:hover .group-hover\:opacity-100 {
+  opacity: 1;
+}
+@media (min-width: 768px) {
+
+  .md\:mb-0 {
+    margin-bottom: 0px;
+  }
+
+  .md\:flex {
+    display: flex;
+  }
+
+  .md\:w-1\/3 {
+    width: 33.333333%;
+  }
+
+  .md\:w-2\/3 {
+    width: 66.666667%;
+  }
+
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .md\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .md\:flex-row {
+    flex-direction: row;
+  }
+}
+@media (min-width: 1024px) {
+
+  .lg\:w-1\/2 {
+    width: 50%;
+  }
+
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lg\:flex-row {
+    flex-direction: row;
+  }
+}* {
+      -ms-overflow-style: none !important;
+      scrollbar-width: none !important;
+    }
+
+    *::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+  </style></head>
+<body class="antialiased selection:bg-electric-blue selection:text-white" vid="11">
+
+    
+    <!-- Top Info Bar -->
+    <div class="fixed top-0 w-full z-50" style="background: #0057FF; border-bottom: 1px solid #0057FF;">
+        <div class="flex justify-between items-center px-8 lg:px-12" style="height: 36px;">
+            <div class="flex items-center gap-6 text-white/50" style="font-size: 11px; font-family: 'IBM Plex Mono', monospace;">
+                <a href="tel:2722800807" class="flex items-center gap-2 text-white hover:text-electric-blue transition-colors">
+                    <i class="ph-bold ph-phone" style="font-size: 12px;"></i>
+                    <span>(272) 280-0807</span>
+                </a>
+                <a href="mailto:dmselectricalservice@gmail.com" class="hidden sm:flex items-center gap-2 text-white hover:text-electric-blue transition-colors">
+                    <i class="ph-bold ph-envelope" style="font-size: 12px;"></i>
+                    <span>dmselectricalservice@gmail.com</span>
+                </a>
+                <span class="hidden lg:flex items-center gap-2 text-white">
+                    <i class="ph-bold ph-map-pin" style="font-size: 12px;"></i>
+                    East Stroudsburg, PA
+                </span>
+            </div>
+            <div class="flex items-center gap-4 text-white" style="font-size: 11px;">
+                <span class="hidden md:inline">PA License #PA174063</span>
+                <span style="color: #0057FF;">|</span>
+                <span>Fully Insured &amp; Bonded</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="fixed w-full z-50 flex items-center justify-between px-8 lg:px-12" vid="12" style="top: 36px; height: 68px; background: #0D0D0D; border-bottom: 3px solid #0057FF;">
+        <div class="flex items-center gap-4" vid="13" style="margin-left: 8px;">
+            <img src="logo.png" alt="DMS Electrical Logo" style="height: 56px; width: auto;">
+            <span class="display-font text-3xl font-bold leading-none mt-1 text-white" vid="16">DMS ELECTRICAL</span>
+        </div>
+        <div class="hidden md:flex items-center gap-12 text-sm font-medium text-white" vid="17">
+            <a href="#services" class="hover:text-electric-blue transition-colors uppercase tracking-widest" vid="18">Services</a>
+            <a href="#why" class="hover:text-electric-blue transition-colors uppercase tracking-widest" vid="19">Why DMS</a>
+            <a href="#area" class="hover:text-electric-blue transition-colors uppercase tracking-widest" vid="20">Service Area</a>
+            <a href="#quote" class="bg-electric-blue text-white px-6 py-2 hover:bg-white hover:text-offblack transition-colors uppercase tracking-widest" vid="21">Get a Quote</a>
+        </div>
+    </nav>
+
+    
+    <section class="relative h-screen w-full overflow-hidden" vid="22">
+        <!-- Full-width background video -->
+        <video autoplay muted loop playsinline poster="hero-video.mp4" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
+            <source src="hero-video.mp4" type="video/mp4">
+        </video>
+        <!-- Gradient overlay -->
+        <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.5) 50%, rgba(0,87,255,0.15) 100%); z-index: 1;"></div>
+
+        <!-- Hero content -->
+        <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-6" style="padding-top: 104px;">
+            <div style="max-width: 900px;">
+                <div class="hero-fade hero-fade-1 flex items-center justify-center gap-4 mb-8">
+                    <div style="width: 40px; height: 2px; background: #0057FF;"></div>
+                    <span class="text-xs font-bold uppercase tracking-widest" style="color: #E8E8E8;">East Stroudsburg, PA &mdash; Serving Monroe County &amp; Beyond</span>
+                    <div style="width: 40px; height: 2px; background: #0057FF;"></div>
+                </div>
+                <h1 class="hero-fade hero-fade-2 hero-headline display-font font-bold mb-8 text-white" style="line-height: 0.9;">Stroudsburg's Finest<br>ELECTRICIANS</h1>
+                <p class="hero-fade hero-fade-3 text-lg max-w-lg mb-12 font-light leading-relaxed" style="margin: 0 auto 3rem; color: #F0F0F0;">
+                    Honest and reliable electrical service for homes and businesses across the Pocono region. Licensed, bonded, and fully insured &mdash; no shortcuts, no sub-contractors.
+                </p>
+                <div class="hero-fade hero-fade-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#quote" class="inline-flex items-center gap-4 group">
+                        <span class="bg-electric-blue text-white display-font text-3xl px-10 py-5 group-hover:bg-white group-hover:text-offblack transition-all">GET A FREE ESTIMATE</span>
+                    </a>
+                    <a href="tel:2722800807" class="inline-flex items-center gap-3 hover:text-white transition-colors" style="font-size: 14px; color: #E8E8E8;">
+                        <i class="ph-bold ph-phone" style="font-size: 18px;"></i>
+                        <span class="font-bold tracking-wider">(272) 280-0807</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom info bar -->
+        <div class="absolute bottom-0 left-0 w-full z-10" style="background: rgba(0,0,0,0.4); backdrop-filter: blur(10px); border-top: 1px solid rgba(255,255,255,0.1);">
+            <div class="flex justify-center items-center gap-12 py-4 text-white/40 text-[10px] tracking-widest uppercase">
+                <span>PA License #PA174063</span>
+                <span style="color: #0057FF;">|</span>
+                <span>Fully Insured &amp; Bonded</span>
+                <span style="color: #0057FF;">|</span>
+                <span>24/7 Emergency Calls</span>
+                <span style="color: #0057FF;">|</span>
+                <span>Free Estimates</span>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-16 left-1/2 z-10" style="transform: translateX(-50%); margin-bottom: 30px;">
+            <div class="scroll-indicator" style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                <span style="color: rgba(255,255,255,0.4); font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em;">Scroll</span>
+                <div style="width: 1px; height: 30px; background: rgba(255,255,255,0.2); position: relative; overflow: hidden;">
+                    <div class="scroll-line" style="width: 100%; height: 50%; background: #0057FF; position: absolute; top: -50%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="services" class="py-32 px-12 border-t border-black" vid="44">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20" vid="45">
+            <div vid="46">
+                <span class="text-electric-blue font-bold text-sm tracking-widest uppercase mb-4 block" vid="47">What We Do</span>
+                <h2 class="text-8xl font-bold uppercase" vid="48">Our Services</h2>
+            </div>
+            <div class="max-w-md text-right" vid="49">
+                <p class="text-sm opacity-60" vid="50">From panel upgrades to full commercial build-outs, we handle every job with the same care and attention to detail. Here's how we can help.</p>
+            </div>
+        </div>
+
+        <div class="grid-clinical grid-cols-1 md:grid-cols-2 lg:grid-cols-3" vid="51">
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group border-black" vid="52">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="53">
+                    <i class="ph-light ph-buildings text-white text-3xl" vid="54"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="55">Commercial Electrical</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="56">Full-service electrical for offices, retail, and industrial spaces. We handle everything from panel installations to complete fit-outs for new construction.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="57">
+                    <li vid="58">- Load Balancing &amp; Distribution</li>
+                    <li vid="59">- Tenant Build-Outs</li>
+                    <li vid="60">- Backup Generator Systems</li>
+                </ul>
+            </div>
+
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group" vid="61">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="62">
+                    <i class="ph-light ph-house text-white text-3xl" vid="63"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="64">Residential Systems</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="65">Keep your family safe with modern panel upgrades, whole-house surge protection, and smart home wiring. We treat every home like it's our own.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="66">
+                    <li vid="67">- Panel Upgrades &amp; Replacements</li>
+                    <li vid="68">- EV Charger Installation</li>
+                    <li vid="69">- Whole-House Rewiring</li>
+                </ul>
+            </div>
+
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group" vid="70">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="71">
+                    <i class="ph-light ph-warning-octagon text-white text-3xl" vid="72"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="73">Emergency Repairs</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="74">Power out? Sparking outlet? We're on call 24/7 for electrical emergencies across the Pocono region. Fast response, done right the first time.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="75">
+                    <li vid="76">- 24/7 Emergency Calls</li>
+                    <li vid="77">- Fault &amp; Outage Diagnosis</li>
+                    <li vid="78">- Smoke / Burning Smell Response</li>
+                </ul>
+            </div>
+
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group" vid="79">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="80">
+                    <i class="ph-light ph-lightning text-white text-3xl" vid="81"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="82">Lighting &amp; Design</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="83">Indoor and outdoor lighting installations that look great and save energy. From recessed kitchen lights to commercial parking lot fixtures.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="84">
+                    <li vid="85">- LED Retrofits &amp; Upgrades</li>
+                    <li vid="86">- Outdoor &amp; Security Lighting</li>
+                    <li vid="87">- Landscape &amp; Accent Lighting</li>
+                </ul>
+            </div>
+
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group" vid="88">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="89">
+                    <i class="ph-light ph-shield-check text-white text-3xl" vid="90"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="91">Inspections &amp; Code</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="92">Buying or selling a home? Need to pass inspection? We provide thorough electrical inspections and bring everything up to current NEC code.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="93">
+                    <li vid="94">- Home Sale Inspections</li>
+                    <li vid="95">- Code Violation Repairs</li>
+                    <li vid="96">- GFCI / AFCI Upgrades</li>
+                </ul>
+            </div>
+
+            
+            <div class="p-12 hover:bg-offblack hover:text-white transition-all group" vid="97">
+                <div class="w-12 h-12 bg-offblack group-hover:bg-electric-blue flex items-center justify-center mb-10 transition-colors" vid="98">
+                    <i class="ph-light ph-circuit-board text-white text-3xl" vid="99"></i>
+                </div>
+                <h3 class="text-4xl mb-4 uppercase" vid="100">Specialty Work</h3>
+                <p class="text-sm leading-loose opacity-70 group-hover:opacity-100 mb-8" vid="101">Hot tub wiring, generator hookups, workshop circuits, and other specialty jobs. If it involves electricity, we've probably done it.</p>
+                <ul class="text-[10px] font-bold uppercase tracking-tighter space-y-2 opacity-50" vid="102">
+                    <li vid="103">- Hot Tub &amp; Pool Wiring</li>
+                    <li vid="104">- Generator Connections</li>
+                    <li vid="105">- Workshop &amp; Garage Circuits</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="why" class="bg-offblack text-white py-32 px-12 overflow-hidden relative" vid="106">
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-24" vid="107">
+            <div vid="108">
+                <span class="text-electric-blue font-bold text-sm tracking-widest uppercase mb-4 block" vid="109">Why Choose Us</span>
+                <h2 class="text-8xl font-bold uppercase mb-12" vid="110">Built On<br vid="111">Trust</h2>
+
+                <div class="space-y-12" vid="112">
+                    <div class="flex gap-8" vid="113">
+                        <span class="display-font text-6xl text-electric-blue" vid="114">15+</span>
+                        <div vid="115">
+                            <h4 class="text-xl font-bold uppercase mb-2" vid="116">Years in the Poconos</h4>
+                            <p class="text-sm opacity-50 max-w-sm" vid="117">We've been serving Stroudsburg and the surrounding communities since 2009. Our reputation is built on referrals.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8" vid="118">
+                        <span class="display-font text-6xl text-electric-blue" vid="119">100%</span>
+                        <div vid="120">
+                            <h4 class="text-xl font-bold uppercase mb-2" vid="121">Licensed &amp; Insured</h4>
+                            <p class="text-sm opacity-50 max-w-sm" vid="122">PA-licensed master electricians with full liability coverage. We never use sub-contractors &mdash; our crew handles every job.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-8" vid="123">
+                        <span class="display-font text-6xl text-electric-blue" vid="124">&lt;90</span>
+                        <div vid="125">
+                            <h4 class="text-xl font-bold uppercase mb-2" vid="126">Minute Response Time</h4>
+                            <p class="text-sm opacity-50 max-w-sm" vid="127">Average arrival time for emergency calls in our core service area. When the lights go out, we show up fast.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative border border-white/10 p-1" vid="128">
+                <div class="w-full h-full bg-white/5 p-12" vid="129">
+                    <div class="mb-12" vid="130">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <h4 class="text-xs uppercase tracking-[0.3em] opacity-40 mb-2" vid="131">What Our Clients Say</h4>
+                            <div style="display: flex; gap: 8px;">
+                                <button onclick="changeTestimonial(-1)" style="width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: white; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s;"><i class="ph-bold ph-caret-left"></i></button>
+                                <button onclick="changeTestimonial(1)" style="width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: white; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s;"><i class="ph-bold ph-caret-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="w-full h-[1px] bg-white/10" vid="132"></div>
+                    </div>
+                    <div id="testimonial-slider">
+                        <p id="testimonial-quote" class="text-4xl display-font uppercase mb-8 leading-tight" style="transition: opacity 0.4s ease;">"We take a lot of pride in doing things the right way. Every wire, every connection — it matters. Our neighbors trust us with their homes, and we don't take that lightly."</p>
+                        <div class="flex items-center gap-4" vid="134">
+                            <div id="testimonial-avatar" class="w-12 h-12 bg-electric-blue flex items-center justify-center" vid="135">
+                                <span class="text-white font-bold" id="testimonial-initials">DS</span>
+                            </div>
+                            <div vid="137">
+                                <p class="font-bold text-sm" id="testimonial-name">DWIGHT STEPHENSON</p>
+                                <p class="text-[10px] opacity-40" id="testimonial-role">OWNER, DMS ELECTRICAL SERVICES</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 6px; margin-top: 20px;">
+                        <span class="testimonial-dot" onclick="goToTestimonial(0)" style="width: 8px; height: 8px; background: #0057FF; cursor: pointer; transition: all 0.3s;"></span>
+                        <span class="testimonial-dot" onclick="goToTestimonial(1)" style="width: 8px; height: 8px; background: rgba(255,255,255,0.2); cursor: pointer; transition: all 0.3s;"></span>
+                        <span class="testimonial-dot" onclick="goToTestimonial(2)" style="width: 8px; height: 8px; background: rgba(255,255,255,0.2); cursor: pointer; transition: all 0.3s;"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="area" class="py-32 px-12" vid="140">
+        <div class="flex flex-col md:flex-row gap-24" vid="141">
+            <div class="md:w-1/3" vid="142">
+                <span class="text-electric-blue font-bold text-sm tracking-widest uppercase mb-4 block" vid="143">Where We Work</span>
+                <h2 class="text-6xl font-bold uppercase mb-8" vid="144">Service Area</h2>
+                <p class="text-sm opacity-60 leading-relaxed mb-12" vid="145">Based in East Stroudsburg, PA. We serve homes and businesses across Monroe County and beyond &mdash; anywhere within about 50 miles.</p>
+                
+                <div class="space-y-4" vid="146">
+                    <div class="flex justify-between items-center py-4 border-b border-black/10" vid="147">
+                        <span class="font-bold uppercase text-sm" vid="148">East Stroudsburg</span>
+                        <span class="text-[10px] opacity-40" vid="149">HQ LOCATION</span>
+                    </div>
+                    <div class="flex justify-between items-center py-4 border-b border-black/10" vid="150">
+                        <span class="font-bold uppercase text-sm" vid="151">Stroudsburg</span>
+                        <span class="text-[10px] opacity-40" vid="152">ZONE A</span>
+                    </div>
+                    <div class="flex justify-between items-center py-4 border-b border-black/10" vid="153">
+                        <span class="font-bold uppercase text-sm" vid="154">Pocono Pines</span>
+                        <span class="text-[10px] opacity-40" vid="155">ZONE B</span>
+                    </div>
+                    <div class="flex justify-between items-center py-4 border-b border-black/10" vid="156">
+                        <span class="font-bold uppercase text-sm" vid="157">Mount Pocono</span>
+                        <span class="text-[10px] opacity-40" vid="158">ZONE B</span>
+                    </div>
+                    <div class="flex justify-between items-center py-4 border-b border-black/10" vid="159">
+                        <span class="font-bold uppercase text-sm" vid="160">Allentown (Commercial Only)</span>
+                        <span class="text-[10px] opacity-40" vid="161">ZONE C</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:w-2/3 h-[500px] relative overflow-hidden border-l-8 border-electric-blue" vid="162">
+                <!-- OpenStreetMap embed centered on East Stroudsburg, PA -->
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-75.35,40.95,-75.15,41.10&layer=mapnik&marker=41.0032,-75.1810"
+                    style="width: 100%; height: 100%; border: 0;"
+                    allowfullscreen
+                    loading="lazy"
+                    title="DMS Electrical Service Area - East Stroudsburg, PA">
+                </iframe>
+                <!-- Overlay label -->
+                <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(13,13,13,0.9)); padding: 24px 20px 16px; text-align: center;">
+                    <p class="display-font text-white text-3xl mb-1">EAST STROUDSBURG, PA</p>
+                    <p class="text-[10px] text-electric-blue font-bold tracking-[0.5em]">SERVING MONROE COUNTY &amp; BEYOND</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="quote" class="bg-white border-t border-black" vid="172">
+        <div class="flex flex-col lg:flex-row" vid="173">
+            <div class="lg:w-1/2 bg-offblack text-white p-20 flex flex-col justify-between" vid="174">
+                <div vid="175">
+                    <span class="text-electric-blue font-bold text-sm tracking-widest uppercase mb-4 block" vid="176">Get In Touch</span>
+                    <h2 class="text-8xl font-bold uppercase mb-12" vid="177">Let's<br vid="178">Talk</h2>
+                </div>
+                <div class="space-y-6" vid="179">
+                    <p class="text-sm opacity-50 uppercase tracking-widest" vid="180">Call Us Directly</p>
+                    <p class="text-2xl font-bold" vid="181">(272) 280-0807</p>
+                    <p class="text-sm opacity-50 uppercase tracking-widest" vid="182">Send Us an Email</p>
+                    <p class="text-2xl font-bold" vid="183">DMSELECTRICALSERVICE@GMAIL.COM</p>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2 p-20" vid="184">
+                <form class="space-y-12" vid="185">
+                    <div class="grid grid-cols-2 gap-12" vid="186">
+                        <div class="space-y-2" vid="187">
+                            <label class="text-[10px] font-bold uppercase tracking-widest opacity-40" vid="188">Your Name</label>
+                            <input type="text" placeholder="FULL NAME" class="w-full border-b border-black/20 py-4 focus:border-electric-blue transition-colors bg-transparent" vid="189">
+                        </div>
+                        <div class="space-y-2" vid="190">
+                            <label class="text-[10px] font-bold uppercase tracking-widest opacity-40" vid="191">Email Address</label>
+                            <input type="email" placeholder="EMAIL ADDRESS" class="w-full border-b border-black/20 py-4 focus:border-electric-blue transition-colors bg-transparent" vid="192">
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-12" vid="193">
+                        <div class="space-y-2" vid="194">
+                            <label class="text-[10px] font-bold uppercase tracking-widest opacity-40" vid="195">Your Location</label>
+                            <input type="text" placeholder="CITY / ZIP" class="w-full border-b border-black/20 py-4 focus:border-electric-blue transition-colors bg-transparent" vid="196">
+                        </div>
+                        <div class="space-y-2" vid="197">
+                            <label class="text-[10px] font-bold uppercase tracking-widest opacity-40" vid="198">Type of Service</label>
+                            <select class="w-full border-b border-black/20 py-4 focus:border-electric-blue transition-colors bg-transparent appearance-none no-rounded" vid="199">
+                                <option vid="200">RESIDENTIAL</option>
+                                <option vid="201">COMMERCIAL</option>
+                                <option vid="202">EMERGENCY</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2" vid="203">
+                        <label class="text-[10px] font-bold uppercase tracking-widest opacity-40" vid="204">Tell Us About Your Project</label>
+                        <textarea rows="4" placeholder="WHAT DO YOU NEED HELP WITH?" class="w-full border-b border-black/20 py-4 focus:border-electric-blue transition-colors bg-transparent resize-none" vid="205"></textarea>
+                    </div>
+
+                    <button class="w-full bg-electric-blue text-white py-6 display-font text-3xl hover:bg-offblack transition-all" vid="206">
+                        SEND REQUEST
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="bg-offblack text-white pt-24 pb-12 px-12 border-t border-white/10" vid="207">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-20 mb-24" vid="208">
+            <div class="col-span-2" vid="209">
+                <div class="flex items-center gap-2 mb-8" vid="210">
+                    <div class="w-6 h-6 bg-electric-blue flex items-center justify-center" vid="211">
+                        <i class="ph-bold ph-lightning text-white text-xs" vid="212"></i>
+                    </div>
+                    <span class="display-font text-4xl font-bold leading-none mt-1" vid="213">DMS ELECTRICAL</span>
+                </div>
+                <p class="text-sm opacity-40 max-w-sm leading-relaxed mb-8" vid="214">
+                    Your local electricians in East Stroudsburg, PA. Honest and reliable service for homes and businesses across Monroe County and beyond. Licensed, bonded, and fully insured.
+                </p>
+                <div class="flex gap-4" vid="215">
+                    <div class="px-3 py-1 border border-white/20 text-[10px] font-bold uppercase" vid="216">PA174063</div>
+                    <div class="px-3 py-1 border border-white/20 text-[10px] font-bold uppercase" vid="217">FULLY INSURED</div>
+                    <div class="px-3 py-1 border border-white/20 text-[10px] font-bold uppercase" vid="218">FULLY BONDED</div>
+                </div>
+            </div>
+            
+            <div vid="219">
+                <h4 class="display-font text-xl mb-6 text-electric-blue uppercase" vid="220">Contact Us</h4>
+                <ul class="space-y-4 text-xs opacity-60" vid="221">
+                    <li class="flex flex-col" vid="222">
+                        <span class="font-bold text-white mb-1" vid="223">PHONE</span>
+                        (272) 280-0807
+                    </li>
+                    <li class="flex flex-col" vid="224">
+                        <span class="font-bold text-white mb-1" vid="225">LOCATION</span>
+                        East Stroudsburg, PA
+                    </li>
+                    <li class="flex flex-col">
+                        <span class="font-bold text-white mb-1">EMAIL</span>
+                        dmselectricalservice@gmail.com
+                    </li>
+                </ul>
+            </div>
+
+            <div vid="226">
+                <h4 class="display-font text-xl mb-6 text-electric-blue uppercase" vid="227">Hours</h4>
+                <ul class="space-y-4 text-xs opacity-60" vid="228">
+                    <li class="flex justify-between" vid="229">
+                        <span vid="230">MON-FRI</span>
+                        <span class="text-white" vid="231">07:00 - 18:00</span>
+                    </li>
+                    <li class="flex justify-between" vid="232">
+                        <span vid="233">SATURDAY</span>
+                        <span class="text-white" vid="234">08:00 - 14:00</span>
+                    </li>
+                    <li class="flex justify-between" vid="235">
+                        <span vid="236">SUNDAY</span>
+                        <span class="text-white text-electric-blue" vid="237">EMERGENCY ONLY</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-center border-t border-white/5 pt-12" vid="238">
+            <p class="text-[10px] opacity-30 uppercase tracking-widest mb-4 md:mb-0" vid="239">© 2025 DMS ELECTRICAL SERVICES. ALL RIGHTS RESERVED.</p>
+            <div class="flex gap-12 text-[10px] opacity-30 uppercase tracking-widest font-bold" vid="240">
+                <a href="#" class="hover:text-electric-blue" vid="241">Licensing</a>
+                <a href="#" class="hover:text-electric-blue" vid="242">Privacy Policy</a>
+                <a href="#" class="hover:text-electric-blue" vid="243">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div class="fixed top-1/2 -right-4 -translate-y-1/2 z-0 pointer-events-none opacity-[0.03]" vid="244">
+        <p class="display-font text-[25rem] leading-none text-black" vid="245">DMS</p>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-toggle" onclick="toggleChatbot()" style="position: fixed; bottom: 28px; right: 28px; z-index: 9999; width: 60px; height: 60px; background: #0057FF; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,87,255,0.4); transition: all 0.3s;">
+        <i class="ph-bold ph-chat-centered-dots" style="color: white; font-size: 28px;"></i>
+    </div>
+
+    <div id="chatbot-window" style="display: none; position: fixed; bottom: 100px; right: 28px; z-index: 9999; width: 380px; height: 520px; background: #0D0D0D; border: 1px solid rgba(255,255,255,0.1); flex-direction: column; box-shadow: 0 20px 60px rgba(0,0,0,0.5);">
+        <!-- Header -->
+        <div style="padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <div style="width: 10px; height: 10px; background: #0057FF; animation: pulse-dot 2s infinite;"></div>
+                <span style="font-family: 'Bebas Neue', sans-serif; color: white; font-size: 18px; letter-spacing: 0.1em;">DMS ELECTRICAL</span>
+            </div>
+            <button onclick="toggleChatbot()" style="background: transparent; border: none; color: rgba(255,255,255,0.4); cursor: pointer; font-size: 18px;"><i class="ph-bold ph-x"></i></button>
+        </div>
+        <!-- Messages -->
+        <div id="chatbot-messages" style="flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px;">
+            <div style="background: rgba(255,255,255,0.05); padding: 12px 16px; max-width: 85%; align-self: flex-start;">
+                <p style="color: white; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.6; margin: 0;">Hey there! Thanks for visiting DMS Electrical. How can we help you today?</p>
+                <span style="color: rgba(255,255,255,0.2); font-size: 10px; margin-top: 6px; display: block;">DMS TEAM</span>
+            </div>
+        </div>
+        <!-- Quick Replies -->
+        <div id="chatbot-quick-replies" style="padding: 0 20px 12px; display: flex; flex-wrap: wrap; gap: 6px;">
+            <button onclick="sendQuickReply('Request a quote')" style="background: transparent; border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); padding: 6px 12px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em; transition: all 0.2s;">Request a Quote</button>
+            <button onclick="sendQuickReply('Emergency service')" style="background: transparent; border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); padding: 6px 12px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em; transition: all 0.2s;">Emergency Service</button>
+            <button onclick="sendQuickReply('Service areas')" style="background: transparent; border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); padding: 6px 12px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em; transition: all 0.2s;">Service Areas</button>
+            <button onclick="sendQuickReply('Business hours')" style="background: transparent; border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); padding: 6px 12px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; cursor: pointer; text-transform: uppercase; letter-spacing: 0.05em; transition: all 0.2s;">Business Hours</button>
+        </div>
+        <!-- Input -->
+        <div style="padding: 12px 20px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; gap: 10px;">
+            <input id="chatbot-input" type="text" placeholder="TYPE MESSAGE..." onkeydown="if(event.key==='Enter')sendMessage()" style="flex: 1; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); padding: 10px 14px; color: white; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.05em;">
+            <button onclick="sendMessage()" style="background: #0057FF; border: none; width: 42px; height: 42px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s;"><i class="ph-bold ph-paper-plane-tilt" style="color: white; font-size: 16px;"></i></button>
+        </div>
+    </div>
+
+    <style>
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        #chatbot-toggle:hover { background: #0D0D0D; transform: scale(1.05); }
+        #chatbot-window button:hover { border-color: #0057FF !important; color: white !important; }
+        #chatbot-messages::-webkit-scrollbar { width: 4px; }
+        #chatbot-messages::-webkit-scrollbar-track { background: transparent; }
+        #chatbot-messages::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); }
+    </style>
+
+    <script>
+        // ── Testimonial Slider ──
+        const testimonials = [
+            {
+                quote: '"We take a lot of pride in doing things the right way. Every wire, every connection — it matters. Our neighbors trust us with their homes, and we don\'t take that lightly."',
+                name: 'DWIGHT STEPHENSON',
+                role: 'OWNER, DMS ELECTRICAL SERVICES',
+                initials: 'DS'
+            },
+            {
+                quote: '"DMS rewired our entire office building and finished ahead of schedule. Clean work, fair price, and Dwight\'s crew cleaned up after themselves every single day. Can\'t ask for more than that."',
+                name: 'MARK JENNINGS',
+                role: 'PROPERTY MANAGER, POCONO PLAZA',
+                initials: 'MJ'
+            },
+            {
+                quote: '"Our panel blew at 2 AM on a Saturday. Dwight had a guy at our house within the hour. They found the problem, fixed it, and even followed up the next week. That\'s the kind of service you just don\'t find anymore."',
+                name: 'SARAH CHEN',
+                role: 'HOMEOWNER, EAST STROUDSBURG',
+                initials: 'SC'
+            }
+        ];
+
+        let currentTestimonial = 0;
+
+        function updateTestimonial() {
+            const t = testimonials[currentTestimonial];
+            const quote = document.getElementById('testimonial-quote');
+            const name = document.getElementById('testimonial-name');
+            const role = document.getElementById('testimonial-role');
+            const initials = document.getElementById('testimonial-initials');
+            const dots = document.querySelectorAll('.testimonial-dot');
+
+            quote.style.opacity = '0';
+            setTimeout(() => {
+                quote.textContent = t.quote;
+                name.textContent = t.name;
+                role.textContent = t.role;
+                initials.textContent = t.initials;
+                quote.style.opacity = '1';
+            }, 300);
+
+            dots.forEach((dot, i) => {
+                dot.style.background = i === currentTestimonial ? '#0057FF' : 'rgba(255,255,255,0.2)';
+            });
+        }
+
+        function changeTestimonial(dir) {
+            currentTestimonial = (currentTestimonial + dir + testimonials.length) % testimonials.length;
+            updateTestimonial();
+        }
+
+        function goToTestimonial(index) {
+            currentTestimonial = index;
+            updateTestimonial();
+        }
+
+        // Auto-advance every 6 seconds
+        setInterval(() => changeTestimonial(1), 6000);
+
+        // ── Hero Parallax ──
+        const heroContent = document.querySelector('.z-10.h-full.flex');
+        if (heroContent) {
+            window.addEventListener('scroll', () => {
+                const scrollY = window.scrollY;
+                const heroHeight = window.innerHeight;
+                if (scrollY < heroHeight) {
+                    heroContent.style.transform = 'translateY(' + (scrollY * 0.3) + 'px)';
+                    heroContent.style.opacity = 1 - (scrollY / heroHeight) * 0.6;
+                }
+            }, { passive: true });
+        }
+
+        // ── Chatbot ──
+        function toggleChatbot() {
+            const win = document.getElementById('chatbot-window');
+            const toggle = document.getElementById('chatbot-toggle');
+            if (win.style.display === 'none' || win.style.display === '') {
+                win.style.display = 'flex';
+                toggle.style.display = 'none';
+            } else {
+                win.style.display = 'none';
+                toggle.style.display = 'flex';
+            }
+        }
+
+        const botResponses = {
+            'request a quote': 'We\'d be happy to give you a free estimate! You can fill out the form on this page, or just give us a call at (272) 280-0807. We usually get back to folks within a couple hours.',
+            'emergency service': 'If you\'ve got an electrical emergency, call us right away at (272) 280-0807 — we\'re available 24/7. We can usually have someone to you within 90 minutes in our service area.',
+            'service areas': 'We\'re based in East Stroudsburg, PA and serve the whole Pocono region — Stroudsburg, Pocono Pines, Mount Pocono, and everywhere in between. We also take commercial jobs out in Allentown. Basically anywhere within about 50 miles of Monroe County.',
+            'business hours': 'We\'re open Monday through Friday 7 AM to 6 PM, and Saturdays 8 AM to 2 PM. Sundays are for emergencies only. But if you\'ve got an urgent situation, our line is always on: (272) 280-0807.'
+        };
+
+        function addMessage(text, isUser) {
+            const container = document.getElementById('chatbot-messages');
+            const msg = document.createElement('div');
+            msg.style.cssText = isUser
+                ? 'background: #0057FF; padding: 12px 16px; max-width: 85%; align-self: flex-end;'
+                : 'background: rgba(255,255,255,0.05); padding: 12px 16px; max-width: 85%; align-self: flex-start;';
+            msg.innerHTML = '<p style="color: white; font-family: \'IBM Plex Mono\', monospace; font-size: 12px; line-height: 1.6; margin: 0;">' + text + '</p>';
+            if (!isUser) {
+                msg.innerHTML += '<span style="color: rgba(255,255,255,0.2); font-size: 10px; margin-top: 6px; display: block;">DMS TEAM</span>';
+            }
+            container.appendChild(msg);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function getBotResponse(input) {
+            const lower = input.toLowerCase();
+            for (const [key, response] of Object.entries(botResponses)) {
+                if (lower.includes(key)) return response;
+            }
+            if (lower.includes('quote') || lower.includes('price') || lower.includes('cost')) return botResponses['request a quote'];
+            if (lower.includes('emergency') || lower.includes('urgent')) return botResponses['emergency service'];
+            if (lower.includes('area') || lower.includes('location') || lower.includes('where')) return botResponses['service areas'];
+            if (lower.includes('hour') || lower.includes('open') || lower.includes('time')) return botResponses['business hours'];
+            return 'Thanks for reaching out! For the fastest response, give us a call at (272) 280-0807, or fill out the quote form on this page and we\'ll get back to you soon.';
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatbot-input');
+            const text = input.value.trim();
+            if (!text) return;
+            addMessage(text, true);
+            input.value = '';
+            setTimeout(() => addMessage(getBotResponse(text), false), 800);
+        }
+
+        function sendQuickReply(text) {
+            addMessage(text, true);
+            document.getElementById('chatbot-quick-replies').style.display = 'none';
+            setTimeout(() => addMessage(getBotResponse(text), false), 800);
+        }
+    </script>
+
+
+</body></html>
